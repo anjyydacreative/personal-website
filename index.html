@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abefe-Balogun Joseph Bolarinwa | Personal Website</title>
+  <meta name="description" content="Personal website showcasing profile, skills, projects, and contact information." />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial;
+      background: linear-gradient(180deg, #020617, #020617 40%, #020617);
+      color: var(--text);
+    }
+    header {
+      padding: 64px 20px; text-align: center;
+      background: radial-gradient(1200px 400px at 50% -10%, rgba(56,189,248,.25), transparent);
+    }
+    header h1 { font-size: 2.5rem; margin: 0; }
+    header p { color: var(--muted); max-width: 720px; margin: 12px auto 0; }
+    nav {
+      position: sticky; top: 0; backdrop-filter: blur(8px);
+      background: rgba(2,6,23,.6); border-bottom: 1px solid rgba(255,255,255,.06);
+    }
+    nav ul { display: flex; gap: 16px; list-style: none; padding: 10px 20px; margin: 0; justify-content: center; }
+    nav a { color: var(--text); text-decoration: none; font-weight: 600; }
+    nav a:hover { color: var(--accent); }
+    section { padding: 56px 20px; max-width: 1100px; margin: 0 auto; }
+    .grid { display: grid; gap: 20px; }
+    @media (min-width: 768px) { .grid-2 { grid-template-columns: 1fr 1fr; } .grid-3 { grid-template-columns: repeat(3, 1fr); } }
+    .card {
+      background: linear-gradient(180deg, rgba(17,24,39,.9), rgba(17,24,39,.7));
+      border: 1px solid rgba(255,255,255,.06); border-radius: 16px; padding: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+    h2 { margin-top: 0; font-size: 1.8rem; }
+    .tag { display: inline-block; padding: 6px 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,.12); color: var(--muted); margin: 6px 6px 0 0; }
+    .btn { display: inline-block; padding: 12px 16px; border-radius: 12px; border: 1px solid rgba(255,255,255,.12); color: var(--text); text-decoration: none; }
+    .btn.primary { background: linear-gradient(135deg, #38bdf8, #22d3ee); color: #020617; font-weight: 700; border: none; }
+    footer { padding: 32px 20px; text-align: center; color: var(--muted); border-top: 1px solid rgba(255,255,255,.06); }
+    input, textarea { width: 100%; padding: 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,.12); background: #020617; color: var(--text); }
+    form button { margin-top: 10px; }
+	.profile-pic {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #38bdf8;
+  margin-bottom: 16px;
+}
+
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header>
+  <img src="images/profile.jpg" alt="My photo" class="profile-pic">
+
+ <h1>Joseph Bolarinwa Abefe-Balogun</h1>
+    <p>Physics with Electronics student • Hardware & Web Enthusiast</p>
+    <div style="margin-top:16px;">
+      <a class="btn primary" href="#projects">View Projects</a>
+      <a class="btn" href="#contact">Contact Me</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="grid grid-2">
+      <div class="card">
+        <h2>About Me</h2>
+        <p>
+          I am a Physics with Electronics student with hands-on experience in computer hardware engineering.
+          I enjoy building practical solutions at the intersection of electronics, computing, and the web.
+        </p>
+      </div>
+      <div class="card">
+        <h2>Highlights</h2>
+        <ul>
+          <li>Computer hardware troubleshooting & repairs</li>
+          <li>Basic web development (HTML, CSS, php)</li>
+          <li>Strong analytical & problem-solving skills</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card">
+      <span class="tag">HTML</span>
+      <span class="tag">CSS</span>
+      <span class="tag">PHP</span>
+      <span class="tag">Computer Hardware</span>
+      <span class="tag">Troubleshooting</span>
+      <span class="tag">Physics</span>
+      <span class="tag">Electronics</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>Personal Website</h3>
+        <p>Responsive personal website built with clean HTML, CSS, PHP.</p>
+      </div>
+      <div class="card">
+        <h3>Hardware Repairs</h3>
+        <p>Hands-on laptop and desktop repair projects during internship.</p>
+      </div>
+      <div class="card">
+        <h3>Academic Mini-Projects</h3>
+        <p>Electronics and physics-related practical assignments.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="grid grid-2">
+      <div class="card">
+        <p>You can reach me via email or through my phone number.</p>
+        <p><strong>Email:</strong> josephabefebalogun@gmail.com</p>
+		<p><strong>Phone number:</strong> 09162413891/ 09054154940</p>
+      </div>
+      <div class="card">
+        <form onsubmit="event.preventDefault(); alert('This demo form does not send messages yet.');">
+          <input placeholder="Abefe-Balogun Joseph Bolarinwa" required />
+          <input type="email" placeholder="josephabefebalogun@gmail.com" required />
+          <textarea rows="4" placeholder="Science, engineering & tech is life." required></textarea>
+          <button class="btn primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="2025"></span>  All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
